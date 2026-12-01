@@ -14,7 +14,7 @@ Criei um aplicativo para organizar endereços de entrega. Ele lê etiquetas por 
 
 Desenvolvi o site institucional e um sistema que reúne propostas comerciais, ordens de serviço e controle financeiro. O fluxo conecta a aprovação da proposta à abertura da demanda operacional.
 
-[Visite o site da Renova Camp](https://renovacamp.com.br/) · [Experimente o sistema de gestão](https://sleek-photon-utwh5q3.shipstatic.com/renova-camp.html)
+[Visite o site da Renova Camp](https://renovacamp.com.br/) · [Experimente o sistema de gestão](https://nova-surge-kk43gyp.shipstatic.com/renova-camp.html)
 
 ### RPM Soluções Energéticas · Site institucional
 
@@ -26,5 +26,5 @@ Desenvolvi o site para apresentar serviços e projetos de energia solar, armazen
 
 Desenvolvi um painel para acompanhar entradas, saídas e saldo.
 
-[Experimente o sistema financeiro](https://sleek-photon-utwh5q3.shipstatic.com/rpm.html)
+[Experimente o sistema financeiro](https://nova-surge-kk43gyp.shipstatic.com/rpm.html)
 
